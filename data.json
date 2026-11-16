@@ -3,8 +3,8 @@
     "Divya Lakshmi": 13,
     "Shirish Mastud": 26,
     "Ashlin Moses": 27,
-    "Ajay Gill": 19,
-    "Chetan Chaudhari": 14,
+    "Ajay Gill": 20,
+    "Chetan Chaudhari": 15,
     "Lalit Mohan": 17
   },
   "excludedDays": [],
@@ -440,6 +440,11 @@
         "name": "Ham.Jodhpur",
         "code": "TD9T",
         "sd": "Shashank Rathore"
+      },
+      {
+        "name": "Ham.DlfSummit",
+        "code": "TBDE",
+        "sd": "Ajay Gill"
       }
     ],
     "Chetan Chaudhari": [
@@ -511,6 +516,11 @@
       {
         "name": "Ham.KOPA.Pune",
         "code": "T26L",
+        "sd": "Subodh"
+      },
+      {
+        "name": "Ham.Season.Mall",
+        "code": "TBOM",
         "sd": "Subodh"
       }
     ],
@@ -4083,5 +4093,5 @@
     }
   ],
   "weekLabel": "18 May – 18 Jun 2026",
-  "lastUpdated": "2026-10-12"
+  "lastUpdated": "2026-11-16"
 }
