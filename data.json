@@ -1,10 +1,10 @@
 {
   "romTotals": {
     "Divya Lakshmi": 13,
-    "Shirish Mastud": 26,
+    "Shirish Mastud": 25,
     "Ashlin Moses": 27,
-    "Ajay Gill": 20,
-    "Chetan Chaudhari": 15,
+    "Ajay Gill": 19,
+    "Chetan Chaudhari": 14,
     "Lalit Mohan": 17
   },
   "excludedDays": [],
@@ -191,11 +191,6 @@
         "name": "Ham.ZoraMall",
         "code": "TBIM",
         "sd": "Virendra Rahevar"
-      },
-      {
-        "name": "Ham.MakerMax",
-        "code": "TLY7",
-        "sd": "Sudhir"
       },
       {
         "name": "Hamleys - HN Hospital",
@@ -427,11 +422,6 @@
         "sd": "Ajay Gill"
       },
       {
-        "name": "Ham.WorldMark",
-        "code": "TAHY",
-        "sd": "Param"
-      },
-      {
         "name": "Ham.Zirakpur",
         "code": "TXR2",
         "sd": "Harsh Sharma"
@@ -445,83 +435,6 @@
         "name": "Ham.DlfSummit",
         "code": "TBDE",
         "sd": "Ajay Gill"
-      }
-    ],
-    "Chetan Chaudhari": [
-      {
-        "name": "Hamleys - PMC,Pune",
-        "code": "THE4",
-        "sd": "Subodh"
-      },
-      {
-        "name": "Hamleys - Quest",
-        "code": "THF4",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - ICC, Pune",
-        "code": "THI2",
-        "sd": "Subodh"
-      },
-      {
-        "name": "Hamleys - Siligur",
-        "code": "THI5",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - Nucleus",
-        "code": "THN2",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - Utkal",
-        "code": "THN6",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - C21, Indore",
-        "code": "THP2",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - Forum",
-        "code": "THQ3",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - South city",
-        "code": "THR3",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Hamleys - CtyCntr",
-        "code": "THS7",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Ham -Phoenix Citadel Indore",
-        "code": "T34O",
-        "sd": "Manmohan"
-      },
-      {
-        "name": "Ham - Mall of Millienimium, Pune",
-        "code": "T2UO",
-        "sd": "Subodh"
-      },
-      {
-        "name": "Ham -  Prozone, Aurangabad",
-        "code": "T6AA",
-        "sd": "Subodh"
-      },
-      {
-        "name": "Ham.KOPA.Pune",
-        "code": "T26L",
-        "sd": "Subodh"
-      },
-      {
-        "name": "Ham.Season.Mall",
-        "code": "TBOM",
-        "sd": "Subodh"
       }
     ],
     "Lalit Mohan": [
@@ -610,6 +523,78 @@
         "code": "TM1F",
         "sd": "Lalit Mohan"
       }
+    ],
+    "Chetan Chaudhari": [
+      {
+        "name": "Hamleys - Quest",
+        "code": "THF4",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - ICC, Pune",
+        "code": "THI2",
+        "sd": "Subodh"
+      },
+      {
+        "name": "Hamleys - Siligur",
+        "code": "THI5",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - Nucleus",
+        "code": "THN2",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - Utkal",
+        "code": "THN6",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - C21, Indore",
+        "code": "THP2",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - Forum",
+        "code": "THQ3",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - South city",
+        "code": "THR3",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Hamleys - CtyCntr",
+        "code": "THS7",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Ham -Phoenix Citadel Indore",
+        "code": "T34O",
+        "sd": "Manmohan"
+      },
+      {
+        "name": "Ham - Mall of Millienimium, Pune",
+        "code": "T2UO",
+        "sd": "Subodh"
+      },
+      {
+        "name": "Ham -  Prozone, Aurangabad",
+        "code": "T6AA",
+        "sd": "Subodh"
+      },
+      {
+        "name": "Ham.KOPA.Pune",
+        "code": "T26L",
+        "sd": "Subodh"
+      },
+      {
+        "name": "Ham.Season.Mall",
+        "code": "TBOM",
+        "sd": "Subodh"
+      }
     ]
   },
   "sdsByRom": {
@@ -636,14 +621,14 @@
       "Param",
       "Shashank Rathore"
     ],
-    "Chetan Chaudhari": [
-      "Subodh",
-      "Manmohan"
-    ],
     "Lalit Mohan": [
       "Khubaib",
       "Lalit Mohan",
       "Ashish Juyal"
+    ],
+    "Chetan Chaudhari": [
+      "Manmohan",
+      "Subodh"
     ]
   },
   "complianceByDate": {
@@ -4093,5 +4078,5 @@
     }
   ],
   "weekLabel": "18 May – 18 Jun 2026",
-  "lastUpdated": "2026-11-16"
+  "lastUpdated": "2026-11-23"
 }
