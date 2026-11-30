@@ -1,7 +1,7 @@
 {
   "romTotals": {
     "Divya Lakshmi": 13,
-    "Shirish Mastud": 25,
+    "Shirish Mastud": 26,
     "Ashlin Moses": 27,
     "Ajay Gill": 19,
     "Chetan Chaudhari": 14,
@@ -200,6 +200,11 @@
       {
         "name": "Ham.Relgreen",
         "code": "TL6N",
+        "sd": "Virendra Rahevar"
+      },
+      {
+        "name": "VIP Road Surat",
+        "code": "TM7Z",
         "sd": "Virendra Rahevar"
       }
     ],
@@ -4078,5 +4083,5 @@
     }
   ],
   "weekLabel": "18 May – 18 Jun 2026",
-  "lastUpdated": "2026-11-23"
+  "lastUpdated": "2026-11-30"
 }
